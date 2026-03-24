@@ -26,3 +26,24 @@ Square it (to avoid negatives + punish big errors)  \
 Average it   \
 “Find the best values of w and b such that cost is minimum”   \
 👉 Lower cost = better model
+
+Today is MAr 24: \
+Learned about gradient descent basics couldnt complete because of the project \
+Used in: \
+
+Linear Regression \
+Logistic Regression \
+Neural Networks \
+
+Imagine:
+
+You are standing on a hill (cost function) \
+Your goal = reach the lowest point (minimum cost) \
+
+👉 What do you do?
+
+Look at slope \
+Take a step downhill \
+Repeat until you reach bottom \
+Completed :25% course \
+
